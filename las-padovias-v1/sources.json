@@ -1,0 +1,11 @@
+{
+  "demoSource": "https://github.com/TheAlgo7/overworld-maps/tree/2417ec6b5d01353998cd2da1e7efbb9340623eb1/android/app/src/main/assets/glyphs",
+  "fallbackSource": "https://github.com/maplibre/demotiles/tree/601ae60796ceceda2cbd2ed3d2ea92d17a84be4b/font/Noto%20Sans%20Regular",
+  "fonts": {
+    "LasPadoviasDisplay": "BarlowCondensedBold",
+    "LasPadoviasText": "InterMedium"
+  },
+  "range": "U+0000\u2013U+FFFF",
+  "license": "OFL-1.1",
+  "note": "Original demo glyph messages take precedence. Missing glyphs use Noto Sans Regular. Composite font banks are renamed to preserve reserved font names. Each source glyph is retained byte-for-byte."
+}
